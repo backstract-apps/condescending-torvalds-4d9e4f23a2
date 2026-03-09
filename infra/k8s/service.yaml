@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: condescending-torvalds-4d9e4f23a2-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: condescending-torvalds-4d9e4f23a2
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
